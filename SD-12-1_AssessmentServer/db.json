@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "first_name": "Joshua",
+      "last_name": "Diaz",
+      "email": "j3@example.com"
+    },
+    {
+      "id": 2,
+      "first_name": "Song",
+      "last_name": "Gonzalez",
+      "email": "sgo@example.com"
+    },
+    {
+      "id": 3,
+      "first_name": "Milagro",
+      "last_name": "Juarez",
+      "email": "miljua23@example.com"
+    },
+    {
+      "id": 4,
+      "first_name": "Olivia",
+      "last_name": "Brown",
+      "email": "olibrown432@example.net"
+    },
+    {
+      "id": 8,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 9,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 10,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 11,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 12,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 13,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 14,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "id": 15,
+      "first_name": "Kai",
+      "last_name": "Nathaniel",
+      "email": "kai.n@example.org"
+    },
+    {
+      "first_name": "Hackerman",
+      "last_name": "Prime",
+      "email": "hackerman@ai.com",
+      "id": 16
+    },
+    {
+      "first_name": "Hackerman",
+      "last_name": "Prime",
+      "email": "hackerman@ai.com",
+      "id": 17
+    },
+    {
+      "first_name": "Albert",
+      "last_name": "Einstein",
+      "email": "alberteinstein@ai.com",
+      "id": 18
+    }
+  ]
+}
